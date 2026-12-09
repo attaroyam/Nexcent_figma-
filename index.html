@@ -12,6 +12,12 @@
 
     <script src="https://cdn.tailwindcss.com"></script>
 
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+>
+
+
 </head>
 
 <body>
@@ -512,12 +518,14 @@
 
 
 
+
 <footer class="bg-gray-900 text-white py-12">
 
-  <div class="max-w-5xl mx-auto px-5 grid md:grid-cols-3 gap-10">
+  <div class="max-w-5xl mx-auto px-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
 
-    <!-- Company information -->
+    <!-- Column 1: Company information -->
     <div>
+
       <img src="assets/Logo.png" alt="Nexcent Logo" class="w-32">
 
       <p class="text-sm text-gray-400 mt-6">
@@ -528,16 +536,37 @@
         All rights reserved.
       </p>
 
-      <!-- Social media links -->
-      <div class="flex gap-4 mt-6">
-        <a href="#" class="text-gray-300 hover:text-green-500">Instagram</a>
-        <a href="#" class="text-gray-300 hover:text-green-500">Facebook</a>
-        <a href="#" class="text-gray-300 hover:text-green-500">Twitter</a>
-      </div>
+      
+<div class="flex gap-3 mt-6">
+
+  <!-- Instagram -->
+  <a href="#" class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center text-white hover:bg-green-600">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+
+  <!-- Facebook -->
+  <a href="#" class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center text-white hover:bg-green-600">
+    <i class="fa-brands fa-facebook-f"></i>
+  </a>
+
+  <!-- Twitter -->
+  <a href="#" class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center text-white hover:bg-green-600">
+    <i class="fa-brands fa-twitter"></i>
+  </a>
+
+  <!-- YouTube -->
+  <a href="#" class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center text-white hover:bg-green-600">
+    <i class="fa-brands fa-youtube"></i>
+  </a>
+
+</div>
+
+
     </div>
 
-    <!-- Company links -->
+    <!-- Column 2: Company -->
     <div>
+
       <h3 class="font-semibold text-lg mb-5">Company</h3>
 
       <ul class="space-y-3 text-sm text-gray-400">
@@ -547,10 +576,12 @@
         <li><a href="#" class="hover:text-white">Pricing</a></li>
         <li><a href="#" class="hover:text-white">Testimonials</a></li>
       </ul>
+
     </div>
 
-    <!-- Support and newsletter -->
+    <!-- Column 3: Support -->
     <div>
+
       <h3 class="font-semibold text-lg mb-5">Support</h3>
 
       <ul class="space-y-3 text-sm text-gray-400">
@@ -558,22 +589,30 @@
         <li><a href="#" class="hover:text-white">Terms of Service</a></li>
         <li><a href="#" class="hover:text-white">Legal</a></li>
         <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+        <li><a href="#" class="hover:text-white">Status</a></li>
       </ul>
 
-      <h3 class="font-semibold text-lg mt-7 mb-4">
+    </div>
+
+    <!-- Column 4: Newsletter -->
+    <div>
+
+      <h3 class="font-semibold text-lg mb-5">
         Stay up to date
       </h3>
 
-      <div class="flex">
+      <div class="flex w-full">
+
         <input
           type="email"
           placeholder="Your email address"
           class="w-full min-w-0 px-3 py-3 rounded-l bg-gray-700 text-white text-sm outline-none"
         >
 
-        <button class="bg-green-600 px-4 rounded-r hover:bg-green-700">
+        <button class="bg-gray-700 px-3 rounded-r hover:bg-green-600">
           →
         </button>
+
       </div>
 
     </div>
@@ -581,6 +620,7 @@
   </div>
 
 </footer>
+
 
 
 
