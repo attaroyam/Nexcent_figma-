@@ -595,27 +595,35 @@
     </div>
 
     <!-- Column 4: Newsletter -->
-    <div>
+    
+<!-- Column 4: Newsletter -->
+<div>
 
-      <h3 class="font-semibold text-lg mb-5">
-        Stay up to date
-      </h3>
+  <h3 class="font-semibold text-lg mb-5">
+    Stay up to date
+  </h3>
 
-      <div class="flex w-full">
+  <!-- Email input with send icon -->
+  <div class="relative w-full">
 
-        <input
-          type="email"
-          placeholder="Your email address"
-          class="w-full min-w-0 px-3 py-3 rounded-l bg-gray-700 text-white text-sm outline-none"
-        >
+    <input
+      type="email"
+      placeholder="Your email address"
+      class="w-full bg-gray-700 text-white text-sm px-3 py-3 pr-10 rounded-md outline-none placeholder-gray-300"
+    >
 
-        <button class="bg-gray-700 px-3 rounded-r hover:bg-green-600">
-          →
-        </button>
+    <button
+      type="button"
+      class="absolute right-3 inset-y-0 flex items-center text-white hover:text-green-400"
+      aria-label="Send email"
+    >
+      <i class="fa-solid fa-paper-plane"></i>
+    </button>
 
-      </div>
+  </div>
 
-    </div>
+</div>
+
 
   </div>
 
